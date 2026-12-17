@@ -79,8 +79,8 @@ yrs <- function(start, end = NULL, like = NULL) {
   
   
 `r yrs(2015, 2020)`**PhD**. Biological Sciences, Louisiana State University\
-Dissertation: [Function, history, and ecology in the exceptional diversification]{.smallcaps}\
-[of murine rodents]{.smallcaps}
+Dissertation: [Function, history, and ecology in the exceptional]{.smallcaps}\
+[diversification of murine rodents]{.smallcaps}
 
 `r yrs(2011, 2014)`**BSc**. Biological Sciences, University of Alaska Fairbanks\
 Undergraduate Thesis: [Climbing behavior of northern Red-backed voles and]{.smallcaps}\
