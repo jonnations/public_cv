@@ -1,11 +1,11 @@
 ---
 output:
-  pdf_document:
-    latex_engine: pdflatex
-    template: svm-latex-cv.tex
   html_document:
     toc: false
     css: cv-style.css
+  pdf_document:
+    latex_engine: pdflatex
+    template: svm-latex-cv.tex
 geometry: margin=0.825in
 title: "CV"
 author: Jonathan A. Nations
