@@ -13,7 +13,7 @@ jobtitle: "Assistant Curator of Mammals"
 address: "Florida Museum of Natural History"
 jobtitle2: "University of Florida "
 fontawesome: yes
-email: jnations@floridamuseum.ufl.edu
+email: jnations1@ufl.edu
 github: jonnations
 web: floridamuseum.ufl.edu/mammals-lab/
 updated: TRUE
@@ -84,6 +84,15 @@ Spacing-->
 ## Grants, Scholarships, & Awards  
 \everypar{\hangindent=1.33cm \hangafter=1}
 
+\textbf{2027-30}\enskip\|\enskip\textbf{National Science Foundation, Directorate of Biological Sciences, Co-PI} *(pending)*.  
+Project: Multilevel Evolution of Superfast Sound Production in Echolocating Bats 
+
+\textbf{2026-29}\enskip\|\enskip\textbf{National Science Foundation, Division of Environmental Biology, Award: 2534128, Lead PI} *(\$901,646* to UF, *\$1,557,080* Total)  
+Project: BIO-AI:Diet Declassified: Using AI-enabled multidimensional diet quantification and 3D morphometrics to measure the tempo and mode of mammalian evolution 
+
+\textbf{2026}\enskip\|\enskip\textbf{Bat ECHO Seed Funding, Co-PI, University of Florida} *(\$90,000)*  
+Project: A conceptual framework linking bat dietary ecology to guano composition for biomonitoring and soil health 
+
 \textbf{2022}\enskip\|\enskip\textbf{Grainger Bioinformatics Center, Field Museum} *(\$5,700)*  
 Project: Dietary metabarcoding of Sulawesi shrews  
 
@@ -102,7 +111,7 @@ Support for $\mu$CT scanning museum specimens at Duke University
 \textbf{2018}\enskip\|\enskip\textbf{American Society of Mammalogists Patton Award} *(\$5,000)*  
 Support for museum-based research by graduate student members of ASM
 
-\textbf{2017}\enskip\|\enskip\textbf{NSF East Asia Pacific Studies Institute Fellow} *(\$8,000)*  
+\textbf{2017}\enskip\|\enskip\textbf{NSF East Asia Pacific Summer Institutes Fellow} *(\$8,000)*  
 Sponsor: Dr. Kevin Rowe, Museums Victoria, Melbourne, Australia  
 
 \textbf{2016}\enskip\|\enskip\textbf{Society of Systematic Biologists Graduate Student Research Award} *(\$1,200)*  
@@ -137,11 +146,20 @@ Distributed by UAF to outstanding undergraduate students
 ## Publications  
 \everypar{\hangindent=1.15cm \hangafter=1}
 
+**2026** \| H Handika, AE Moncrieff, C Henderson, A Dadaian, CM Gordon, R Canton, AS Chipps, N Inayah, A Chornelia, MA Rego, N Pérez-Amaya, LB Gan, AT Jaiswal, DD Lee, J Yu, AJ Aravind, DR Evangelista, SL Rutledge, DJ Elías, EM Troyer, GS de Miranda, L Vonnahme, B Shi, **JA Nations**, G Del-Rio, G Thom, A Porto, JA Esselstyn. NAHPU natural history data acquisition and management. *In Review*. [EcoEvoRxiv Preprint Link](https://doi.org/10.32942/X21M6D) https://doi.org/10.32942/X21M6D\
+
+**2026** \| AG Naas, AFP Mation, F Vejm\v{e}lka, K Helgen, YS Fitriana, DS Okena, RP Miguez, **JA Nations**, KC Rowe, A Herrel, PH Fabre. Caudal vertebral convergence in relation to tail prehensility in Murinae (Rodentia). *In Revision*.
+
+**2026** \| E Amson, D Hernández-Roco, H Hung, Q Martinez, D Koyabu, AH Schwerman, S Čermák, **JA Nations**, GS Ferreira, E Robert, K He, P Arnold. Rapid phylogenetic and ecomorphological radiation in the early evolution of true moles. *In Revision*.
+
+**2026** \| D Reuter, S Hopkins, **JA Nations**, KEJ Lintulaasko, AH Hurlbert, R Guralnick, MA Lawing. Making sense of dietary niches in ecology and evolution. *Accepted*. Proceedings of the Royal Society B\
+
 **2025** \| TC Giarla, AS Achmadi, PH Fabre, H Handika, AS Chipps, MT Swanson, **JA Nations**, MA Morni, J William-Dee, N Inayah, E Dwi Jayanti, M Rizaldi Trias Jaya Putra, Nurdin, KE Griffin, FAA Khan, LR Heaney, KC Rowe, JA Esselstyn. Systematics and historical biogeography of Crunomys and Maxomys (Muridae: Murinae), with the description of a new species from Sulawesi and new genus-level classification. The Journal of Mammalogy. 106(4): 1-27.
 
 **2025** \| **JA Nations**, BA Kohli, H Handika, AS Achmadi, MJ Polito, KC Rowe, JA Esselstyn. The roles of isolation and interspecific interaction in generating the functional diversity of an insular mammal radiation. Oikos. 2025(3): e10888.
-
+<!--
 **2024** \| MT Swanson, AS Achmadi, **JA Nations**, MW Henson, H Handika, S Anita, KC Rowe, H Bennadji, MJ Polito & JA Esselstyn. Bacterial families variably associated with diet along the gut in a trophically diverse community of wild rodents. *In Review*.
+-->  
 
 **2024** \| **JA Nations**, H Handika, A Mursyid, R Darma Busta, Apandi, AS Achmadi, JA Esselstyn. Three new species of shrew (Soricidae: *Crocidura*) from West Sumatra, Indonesia: elevational and morphological divergence in syntopic, sister taxa. The Journal of Mammalogy. 105(2): 372-389.
 
@@ -152,7 +170,7 @@ Distributed by UAF to outstanding undergraduate students
 
 **2022** \| **JA Nations**, TC Giarla, A Morni, J William-Dee, MT Swanson, AE Hiller, F Khan, JA Esselstyn. Molecular data from the holotype of the enigmatic Bornean Black Shrew, *Suncus ater* Medway, 1965 (Soricidae, Crocidurinae), place it in the genus *Palawanosorex*. ZooKeys. 1137:17-31. [ZooKeys hyperlink](https://zookeys.pensoft.net/article/94217/)
 
-**2021** \| RS Marcondes\*, **JA Nations**\*, GF Seeholzer, & RT Brumfield. 2021. Rethinking Gloger's rule: climate, light environments, and color in a diverse family of tropical birds. The American Naturalist. 197(5): 592-606.\
+**2021** \| RS Marcondes\*, **JA Nations**\*, GF Seeholzer, & RT Brumfield. Rethinking Gloger's rule: climate, light environments, and color in a diverse family of tropical birds. The American Naturalist. 197(5): 592-606.\
 \**Joint first authorship*
 
 **2021** \| **JA Nations**, GG Mount, SM Morere\*, AS Achmadi, KC Rowe, & JA Esselstyn. Locomotory mode transitions alter phenotypic evolution and lineage diversification in an ecologically rich clade of mammals. Evolution. 75(2): 376-393.\
@@ -162,11 +180,8 @@ Distributed by UAF to outstanding undergraduate students
 \**Undergraduate author*
 
 **2020** \| EJ Roycroft\*, **JA Nations**\*, & KC Rowe. Environment predicts repeated body size shifts in a recent radiation of Australian mammals. Evolution. 74(3): 671-680.\
-\**Joint first authorship*\
+\**Joint first authorship*
 
-<!--
-LINE BREAK INTRODUCED ABOVE WITH BACKSLASH (to avoid cutting citation in 1/2)
---> 
 **2019** \| **JA Nations**, LR Heaney, TC Demos, AS Achmadi, KC Rowe, & JA Esselstyn. A Simple Skeletal Measurement Effectively Predicts Climbing Behavior in Murine Rodents. Biological Journal of the Linnean Society. 128(2): 323-336.\
 *Selected for BJLS Ecomorphology Collection Virtual Issue*
 
@@ -177,7 +192,7 @@ LINE BREAK INTRODUCED ABOVE WITH BACKSLASH (to avoid cutting citation in 1/2)
 ## Invited Book Chapters  
 \everypar{\hangindent=1.15cm \hangafter=1}
 
-**2024** \| **JA Nations**, L Weaver, D Grossnickle. Predictors of Arboreality from the Mammalian Appendicular Skeleton Illuminate Locomotor Trends Among Early Mammals. In: MC Granatosky, SLD Toussaint & D Youlatos (Eds.) *Functional Morphology and Biomechanics of Arboreal Locomotion in Tetrapods.* In Press. [bioRxiv Preprint](https://www.biorxiv.org/content/10.1101/2025.07.09.663922v1)\
+**2024** \| **JA Nations**, L Weaver, D Grossnickle. Predictors of Arboreality from the Mammalian Appendicular Skeleton Illuminate Locomotor Trends Among Early Mammals. In: MC Granatosky, SLD Toussaint & D Youlatos (Eds.) *Functional Morphology and Biomechanics of Arboreal Locomotion in Tetrapods.* In Press. [bioRxiv Preprint Link](https://www.biorxiv.org/content/10.1101/2025.07.09.663922v1) https://www.biorxiv.org/content/10.1101/2025.07.09.663922v1\
 
 ## Invited & Departmental Seminars
 \everypar{\hangindent=1.15cm \hangafter=1}
@@ -195,7 +210,7 @@ LINE BREAK INTRODUCED ABOVE WITH BACKSLASH (to avoid cutting citation in 1/2)
 **2021** \| EvMorph Seminar, University of Chicago, Chicago, IL  
 *Function, history, and ecology in two exceptional (and exceptionally different) mammal radiations*  
 
-**2021** \| Departmental Seminar, Sienna College, Loudonville, NY  
+**2021** \| Departmental Seminar, Siena College, Loudonville, NY  
 *Function, history, and ecology in the exceptional diversification of murine rodents*  
 
 **2019** \| LSU Museum of Natural Science Seminar, Baton Rouge, LA  
@@ -216,6 +231,9 @@ LINE BREAK INTRODUCED ABOVE WITH BACKSLASH (to avoid cutting citation in 1/2)
 
 ## Conference Presentations
 \everypar{\hangindent=1.15cm \hangafter=1}
+
+**2026** \| American Society of Mammalogists Annual Meeting, Norfolk, VA  
+*Emergent properties of the mammalian multivariate dietspace*
 
 **2024** \| American Society of Mammalogists Annual Meeting, Boulder, CO  
 *(Mis)matched Morphologies? Postcranial functional morphology in a “non-adaptive” radiation*
@@ -278,23 +296,39 @@ LINE BREAK INTRODUCED ABOVE WITH BACKSLASH (to avoid cutting citation in 1/2)
 
 **Graduate Students:**\ 
 
-**Ellie Bollich**: **2025-present** - PhD., Florida Museum & Biology Department - Ecological radiation of Malay Archipelago shrews
+**Ellie Bollich**: **2025-present**, **Committee Chair** - PhD., Florida Museum & Biology Department - Ecological radiation and neuroanatomy of Malay Archipelago shrews
 
-**Meghan Holst**: **2025-present** - PhD., Florida Museum & School of Natural Resources and Environment - Cryptic coloration and intraspecific variation in Florida rodents.
+**Meghan Holst**: **2025-present**, **Committee Chair** - PhD., Florida Museum & School of Natural Resources and Environment - Cryptic coloration and intraspecific variation in Florida rodents.
+
+**Dylan Morris**: **2026-present**, **Committee Member** - PhD., Biology Department - Phylogenomics of the avian Palaeognathes.
+
+**Shay Rice**: **2025-present**, **Committee Member** - PhD., Florida Museum & Geology Department - Rhinocerotidae diversity through time.
+
+**Amanda Fitch**: **2025-present**, **Committee Member** - PhD., Anthropology Department - Morphological evolution in domestic canines
+
+**Kelsey Fenner**: **2024-present**, **Committee Member** - PhD., Florida Museum & Biology Department - Evolutionary and morphological divergence in skinks.
 
 **Undergraduate Students:**\ 
 
-**Kylie Stainback**: **2026-present** - Florida Museum Intern - Survey of Pine Island small mammals from Great Horned owl pellets.
+**Amberle Brown**: **2026-present** - Florida Museum - Intraspecific variation in geometric morphometrics of mammal dentition.
 
-**Chloe Lynn**: **2025-present** - Florida Museum - 3D imaging of FLMNH Florida Panther collection for morphometrics and developmental instability research. 
+**Valeria Sandoval-Sanchez**: **2026-present** - Florida Museum - Postcranial morphometrics of Malay Archipelago shrews.
+
+**Emily Bradshaw**: **2026-present** - Florida Museum - Postcranial morphometrics of Malay Archipelago shrews.
+
+**Kylie Stainback**: **2026-present** - Florida Museum Intern - Survey of Pine Island small mammals from Great Horned owl pellets.
 
 **Brooks Rogers**: **2025-present** - Florida Museum - Morphometrics of climbing in an assemblage of neotomine rodents in Florida. 
 
-**Chloe Hwang**: **2025** - Florida Museum Intern - Curation and 3D imaging of recently acquired opossum accession (~800 individuals). 
+**Chloe Lynn**: **2025-2026** - Florida Museum - 3D imaging of FLMNH Florida Panther collection for morphometrics and developmental instability research. 
 
-**Veronica Ramos**: **2024** - Florida Museum Intern - Processing microCT data to quantify the function of an undescribed bone in the shoulder of crocidurine shrews. 
+**Miranda Fernandez-Brito**: **2025-2026** - Florida Museum - Segmentation and rendering of microCT scans of Malay Archipelago Shrews. 
 
-**Alana Rush**: **2024-2025** - Florida Museum - Identifying Florida localities for museum resurvey projects & processing microCT data of crocidurine shrew crania. 
+**Chloe Hwang**: **2024-2025** - Florida Museum Intern - Curation and 3D imaging of recently acquired opossum accession (~800 individuals). Now Pre-Vet at Cornell.
+
+**Veronica Ramos**: **2024** - Florida Museum Intern - Processing microCT data to quantify the function of an undescribed bone in the shoulder of crocidurine shrews. Now NSF GRFP Fellow, Vanderbilt.
+
+**Alana Rush**: **2024-2025** - Florida Museum - Identifying Florida localities for museum resurvey projects & processing microCT data of crocidurine shrew crania. Now PhD student in School of Natural Resources and Environment, UF.
 
 **Davey Cagle**: **2024** - Florida Museum - Curatorial work and shrew morphometric research. 
 
@@ -325,11 +359,13 @@ LINE BREAK INTRODUCED ABOVE WITH BACKSLASH (to avoid cutting citation in 1/2)
 ## Teaching & Training
 \everypar{\hangindent=1.15cm \hangafter=1}
 
-**2025** \| **Mammalogy**: Instructor. Origins, diversity, biogeography, phylogeny, and ecology of mammals.  ZOO5486/ZOO4926/WIS4934, Biology Department & Department of Wildlife Ecology and Conservation, University of Florida. Taught every Fall semester.
+**2026** | **Phylogenetic Comparative Methods Workshop**: Instructor. Graduate workshop on phylogenetic comparative methods, focused on conceptual understanding. Florida Museum, University of Florida.
 
-**2025** \| **Principles of Systematic Biology**: Co-Instructor. History and overview of systematic Biology.  BOT6726/ZOO6927, Biology Department, University of Florida. Taught every other Spring semester.
+**2025-** \| **Mammalogy**: Instructor. Origins, diversity, biogeography, phylogeny, and ecology of mammals.  ZOO5486/ZOO4926/WIS4934, Biology Department & Department of Wildlife Ecology and Conservation, University of Florida. *Taught every Fall semester*.
 
-**2024-2025** \| **Phylogenetics Seminar**: Co-Instructor. Graduate seminar on topics in phylogenetics.  BOT6935, Biology Department, University of Florida. Taught every Fall semester.
+**2025-** \| **Principles of Systematic Biology**: Co-Instructor. History and overview of systematic Biology.  BOT6726/ZOO6927, Biology Department, University of Florida. *Taught every other Spring semester*.
+
+**2024-** \| **Phylogenetics Seminar**: Co-Instructor. Graduate seminar on topics in phylogenetics.  BOT6935, Biology Department, University of Florida. *Taught every Fall semester*.
 
 **2023** \| **Bayesian Approaches to Data Analysis**: Co-Instructor. Graduate seminar on Bayesian multilevel modeling. GEOS 36200, Department of the Geophysical Sciences, University of Chicago
 
@@ -352,6 +388,8 @@ Lead 12 undergraduate Mammalogy students on a field survey - Kisatchie National 
 
 ## Outreach
 \everypar{\hangindent=1.15cm \hangafter=1}
+
+**2026** \| **UF Bat Houses Education Kiosk**: Developed a public education kiosk at the University of Florida Bat Houses (>200,000 bats), viewed by thousands of visitors annually.
 
 **2025** \| **Volunteer Lecture**: FLMNH Randell Research Center, Pineland, Florida
 
@@ -411,6 +449,8 @@ American Society of Mammalogists Grants in Aid.\
 ## Departmental Service
 \everypar{\hangindent=2.85cm \hangafter=1}
 
+\textbf{2026\enskip\enskip\enskip\enskip\enskip\enskip\enskip\enskip\enskip}\enskip\|\enskip Search Committee Member, Curator of Fishes, Florida Museum of Natural History
+
 \textbf{2025\enskip-\enskip present}\enskip\|\enskip Departmental Action Committee, Florida Museum of Natural History
 
 \textbf{2024\enskip-\enskip present}\enskip\|\enskip Digitization Committee, Florida Museum of Natural History\
@@ -420,6 +460,8 @@ American Society of Mammalogists Grants in Aid.\
 
 ## Fieldwork: Museum Collection Expeditions
 \begin{itemize}[noitemsep]
+    \item Mt. Malindang, Mindanao, The Philippines, January 2027 \textit{(upcoming)}
+    \item Mt. Hulu Palik, Bengkulu, Sumatra, Indonesia, May 2027 \textit{(upcoming)}
     \item North Central Florida, various, 2025 - present
     \item Mt. Kalatungan, Central Mindanao, The Philippines, 2025
     \item Mt. Patah, South Sumatra, Indonesia, 2023

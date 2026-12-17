@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (TeX Live 2025) (preloaded format=pdflatex 2025.11.10)  30 MAR 2026 10:08
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (TeX Live 2025) (preloaded format=pdflatex 2025.11.10)  4 DEC 2026 12:08
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -538,47 +538,32 @@ Underfull \hbox (badness 10000) in paragraph at lines 190--192
 [1
 
 {/Users/jnations1/Library/TinyTeX/texmf-var/fonts/map/pdftex/updmap/pdftex.map}{/Users/jnations1/Library/TinyTeX/texmf-dist/fonts/enc/dvips/base/8r.enc}{/Users/jnations1/Library/TinyTeX/texmf-dist/fonts/enc/dvips/fontawesome/fontawesometwo.enc}]
-Underfull \hbox (badness 10000) in paragraph at lines 256--258
+Underfull \hbox (badness 10000) in paragraph at lines 272--274
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 298--302
 
  []
 
 [2]
-Underfull \hbox (badness 10000) in paragraph at lines 325--329
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 336--340
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 345--352
+Underfull \hbox (badness 10000) in paragraph at lines 370--374
 
  []
 
 [3]
-Underfull \hbox (badness 10000) in paragraph at lines 403--407
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 492--495
+Underfull \hbox (badness 10000) in paragraph at lines 438--442
 
  []
 
 [4]
-Underfull \hbox (badness 10000) in paragraph at lines 569--574
+Underfull \hbox (badness 10000) in paragraph at lines 531--534
 
  []
 
 [5]
-Underfull \hbox (badness 10000) in paragraph at lines 621--624
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 672--673
+Underfull \hbox (badness 10000) in paragraph at lines 637--642
 
  []
 
@@ -588,19 +573,29 @@ Underfull \hbox (badness 10000) in paragraph at lines 694--697
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 706--710
+Underfull \hbox (badness 10000) in paragraph at lines 750--751
+
+ []
+
+[7]
+Underfull \hbox (badness 10000) in paragraph at lines 772--775
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 718--720
+Underfull \hbox (badness 10000) in paragraph at lines 784--788
 
  []
 
-LaTeX Font Info:    Trying to load font information for TS1+pplj on input line 727.
+
+Underfull \hbox (badness 10000) in paragraph at lines 799--801
+
+ []
+
+LaTeX Font Info:    Trying to load font information for TS1+pplj on input line 808.
 (/Users/jnations1/Library/TinyTeX/texmf-dist/tex/latex/psnfss/ts1pplj.fd
 File: ts1pplj.fd 2004/09/06 font definitions for TS1/pplj.
-) [7] (./PDF_CV.aux)
+) [8] (./PDF_CV.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2025-10-24>
@@ -609,18 +604,18 @@ Package rerunfilecheck Info: File `PDF_CV.out' has not changed.
 (rerunfilecheck)             Checksum: 23C8FE14AC1467DFC38F87896DF5EB69;2014.
  ) 
 Here is how much of TeX's memory you used:
- 15761 strings out of 469458
- 244006 string characters out of 5466770
+ 15817 strings out of 469458
+ 244472 string characters out of 5466770
  699580 words of memory out of 5000000
  43904 multiletter control sequences out of 15000+600000
- 673539 words of font info for 280 fonts, out of 8000000 for 9000
+ 676243 words of font info for 324 fonts, out of 8000000 for 9000
  36 hyphenation exceptions out of 8191
- 72i,6n,79p,1195b,584s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 72i,6n,79p,1195b,495s stack positions out of 10000i,1000n,20000p,200000b,200000s
  </Users/jnations1/Library/TinyTeX/texmf-var/fonts/pk/ljfour/jknappen/ec/ectt1000.600pk></Users/jnations1/Library/TinyTeX/texmf-dist/fonts/type1/public/fontawesome/FontAwesome.pfb></Users/jnations1/Library/TinyTeX/texmf-dist/fonts/type1/public/fpl/fplbj8a.pfb></Users/jnations1/Library/TinyTeX/texmf-dist/fonts/type1/public/mathpazo/fplmri.pfb></Users/jnations1/Library/TinyTeX/texmf-dist/fonts/type1/public/fpl/fplrc8a.pfb></Users/jnations1/Library/TinyTeX/texmf-dist/fonts/type1/public/fpl/fplrij8a.pfb></Users/jnations1/Library/TinyTeX/texmf-dist/fonts/type1/urw/palatino/uplb8a.pfb></Users/jnations1/Library/TinyTeX/texmf-dist/fonts/type1/urw/palatino/uplr8a.pfb></Users/jnations1/Library/TinyTeX/texmf-dist/fonts/type1/urw/palatino/uplri8a.pfb>
-Output written on PDF_CV.pdf (7 pages, 156318 bytes).
+Output written on PDF_CV.pdf (8 pages, 160872 bytes).
 PDF statistics:
- 168 PDF objects out of 1000 (max. 8388607)
- 122 compressed objects within 2 object streams
- 21 named destinations out of 1000 (max. 500000)
+ 178 PDF objects out of 1000 (max. 8388607)
+ 130 compressed objects within 2 object streams
+ 22 named destinations out of 1000 (max. 500000)
  53353 words of extra memory for PDF output out of 61914 (max. 10000000)
 
